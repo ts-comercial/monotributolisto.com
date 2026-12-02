@@ -7,7 +7,7 @@
    ───────────────────────────────────────────────────────────────────────── */
 
 const WA      = '5491178193961';
-const CRM     = 'https://crm-supabase-six.vercel.app/api/lead-intake';
+const CRM     = 'https://tributosimple.tech/api/lead-intake';
 const ORIGEN  = 'monotributolisto.com';
 const VARIANTE = 'B';
 const PRECIO  = 60000;
